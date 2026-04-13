@@ -1,0 +1,4 @@
+URGENT MULTIPLE TICKETS:
+1. The daemon crashes with a "double-free" when multiple microservices purge the same key.
+2. The Background Worker occasionally crashes with a Use-After-Free when processing payloads retrieved from `get_item()`.
+3. The Ops team reports the daemon's RAM usage slowly balloons over 72 hours until the system runs out of memory and is killed by the OS (OOM Killer).
